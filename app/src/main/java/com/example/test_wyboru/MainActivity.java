@@ -67,13 +67,14 @@ public class MainActivity extends AppCompatActivity {
                             if (aktualnePytanie<pytanieArrayList.size()-1) {
                                 aktualnePytanie++;
                                 wypelnijWidokPytania(aktualnePytanie);
-                                Toast.makeText(MainActivity.this,
-                                        ""+radioGroup.getCheckedRadioButtonId()
-                                        +"\n"+R.id.radioButtonA,
-                                        Toast.LENGTH_SHORT)
-                                        .show();
+//                                 Toast.makeText(MainActivity.this,
+//                                        ""+radioGroup.getCheckedRadioButtonId()
+//                                        +"\n"+R.id.radioButtonA,
+//                                        Toast.LENGTH_SHORT)
+//                                        .show();
                                 aktualnePytanie++;
                                 radioGroup.clearCheck();
+
                             }
 
                         }

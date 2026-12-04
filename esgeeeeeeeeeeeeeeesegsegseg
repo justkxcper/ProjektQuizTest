@@ -1,0 +1,29 @@
+[33mcommit 1a397aa308ddeec5185d9d4faa3d16ce78565b6d[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m)[m
+Author: justkxcper <just.kxcper@gmail.com>
+Date:   Fri Dec 4 11:17:55 2026 +0100
+
+    dodanie sprawdzenia odpowiedzi
+
+[33mcommit e8c0ef30c7b23b61ce7d4a747840f45bec92169e[m[33m ([m[1;31morigin/master[m[33m, [m[1;31morigin/HEAD[m[33m)[m
+Author: unknown <you@example.com>
+Date:   Tue Dec 1 10:23:17 2026 +0100
+
+    dodanie funkcji guzika
+
+[33mcommit 910a24d8b4a24c83ec00ab675be6f0dd88feb13a[m
+Author: unknown <you@example.com>
+Date:   Tue Dec 1 10:20:31 2026 +0100
+
+    dodanie pytan
+
+[33mcommit 2aba9015716eca8510afb864a5dce937f3cfe607[m
+Author: unknown <you@example.com>
+Date:   Tue Dec 1 09:21:15 2026 +0100
+
+    feat : dodaj klase pytania
+
+[33mcommit fa4cbeb08053bb52454a43a0bc64d02011a1ad3b[m
+Author: unknown <you@example.com>
+Date:   Tue Dec 1 09:06:09 2026 +0100
+
+    pusty projekt
