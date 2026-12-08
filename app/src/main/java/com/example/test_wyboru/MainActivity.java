@@ -122,6 +122,14 @@ public class MainActivity extends AppCompatActivity {
 
     }
 
+    private void wypelnijWidokPytanie(int ktorePytanie) {
+        Pytanie aktualnePytanie = pytanieArrayList.get(ktorePytanie);
+        tresc.setText(aktualnePytanie.getTrescPytania());
+        for (int i = 0; i < radioButtons.length; i++) {
+            radioButtons[i].setText(aktualnePytanie.getOdpowiedzi()[i]);
+        }
+    }
+
     private boolean sprawdzOdpowiedz(int ktorePytania) {
         int zaznaczona =-1;
         if (radioGroup.getCheckedRadioButtonId() == R.id.radioButtonA) {
@@ -183,6 +191,14 @@ public class MainActivity extends AppCompatActivity {
         tresc.setText(aktualnePytanie.getTrescPytania());
         for (int i = 0; i <radioButtons.length; i ++){
             radioButtons[i].setText(aktualnePytanie.getOdpowiedzi()[i]);
+        }
+    }
+
+    private boolean SprawdzOdpowiedz2(int aktualnePytanie) {
+        for (int i = 0; i < radioButtons.length; i++) {
+            if (radioButtons[i].isChecked()) {
+                pytanieArrayList.get(aktualnePytanie).sprawdzOdpowiedz(i);
+            }
         }
     }
 }
