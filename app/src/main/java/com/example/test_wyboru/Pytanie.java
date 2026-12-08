@@ -6,6 +6,8 @@ public class Pytanie {
     private  int poprawnaOdpowiedz;
     private boolean czyPoprawnieOdpowiedziano;
 
+    private int idUdzielonejOdpowiedzi = -1;
+
     public Pytanie(String trescPytania,
                    String odpA,String odpB,String odpC,String odpD, int poprawnaOdpowiedz) {
 
@@ -33,5 +35,17 @@ public class Pytanie {
 
     public boolean isCzyPoprawnieOdpowiedziano() {
         return czyPoprawnieOdpowiedziano;
+    }
+
+    public Pytanie(String trescPytania, String[] odpowiedzi, int poprawnaOdpowiedz, boolean czyPoprawnieOdpowiedziano, int idUdzielonejOdpowiedzi) {
+        this.trescPytania = trescPytania;
+        this.odpowiedzi = odpowiedzi;
+        this.poprawnaOdpowiedz = poprawnaOdpowiedz;
+        this.czyPoprawnieOdpowiedziano = czyPoprawnieOdpowiedziano;
+        this.idUdzielonejOdpowiedzi = idUdzielonejOdpowiedzi;
+    }
+
+    public void sprawdzOdpowiedz(int i) {
+
     }
 }

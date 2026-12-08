@@ -1,8 +1,10 @@
 package com.example.test_wyboru;
 
+import android.media.Image;
 import android.os.Bundle;
 import android.view.View;
 import android.widget.Button;
+import android.widget.ImageView;
 import android.widget.RadioButton;
 import android.widget.RadioGroup;
 import android.widget.TextView;
@@ -15,6 +17,25 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowInsetsCompat;
 
 import java.util.ArrayList;
+
+//    ImageView[] zdjecia = {
+//            ImageView zdj1 = findViewById(R.id.zdj1);
+//            ImageView zdj2 = findViewById(R.id.zdj2);
+//            ImageView zdj3 = findViewById(R.id.zdj3);
+//    }
+
+//String[] zdj = {
+//        ImageView zdj1 = findViewById(R.id.zdj1);
+//ImageView zdj2 = findViewById(R.id.zdj1);
+//ImageView zdj3 = findViewById(R.id.zdj1);
+//
+//    }
+
+// siemaco tam u ciebie mordeczko kochana axdddd babuszkababuszka babuszka babauszka as
+// dafssgjkdajkdjkdjkdjkdjkdjkdjkdjkdjkdjkdjkdjkdjkdjkdjkdgsdllllllllllllllllllllllllllll
+// fsdfewfpsdfoidsfdsfofisdpfsfsdfopsdfspdofisdfposdfpisodfpsodfisdpofisdpfoisdpofisdpfisdp
+// ofisdpfoisdpofisdpfoisdpofisdpofisdpoifspodifpsodifpsodifsoidfposdfipsdoifpsodifsdpoifsdpofi
+// psodfisdpofisodfisdpiofpsdof
 
 public class MainActivity extends AppCompatActivity {
 
@@ -184,7 +205,9 @@ public class MainActivity extends AppCompatActivity {
         this.aktualnePytanie = aktualnePytanie;
     }
 
+    private void SprawdzOdpowiedz() {
 
+    }
 
     private void wypelnijWidokPytania(int ktorePytanie){
         Pytanie aktualnePytanie = pytanieArrayList.get(ktorePytanie);
@@ -200,5 +223,12 @@ public class MainActivity extends AppCompatActivity {
                 pytanieArrayList.get(aktualnePytanie).sprawdzOdpowiedz(i);
             }
         }
+        return false;
     }
+
+    public int licznikPoprawnychOdp(int licznik, int liczbaPopr) {
+
+        return 0;
+    }
+
 }
