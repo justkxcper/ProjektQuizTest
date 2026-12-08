@@ -143,6 +143,47 @@ public class MainActivity extends AppCompatActivity {
 
     }
 
+    //
+     //
+     //
+     //
+     //
+     //
+     //
+     //
+     //
+     //
+     //
+     //
+     //
+     //
+     //
+     //
+
+    //******
+
+    ///
+    ///
+    ///
+    ///              |                 |
+    ///              |_________________|
+    ///                 |           |
+    ///                 |           |
+    ///                 |           |
+    ///                 |           |
+    ///                 |           |
+    ///                 |           |
+    ///                 |           |
+    ///                 |           |
+    ///                 |           |
+    ///                 |           |
+    ///        _________|           |________
+    ///       /                              \
+    ///      /               ||               \
+    ///      |               ||               |
+    ///       \             /  \             /
+    ///        \___________/    \___________/
+
     private void wypelnijWidokPytanie(int ktorePytanie) {
         Pytanie aktualnePytanie = pytanieArrayList.get(ktorePytanie);
         tresc.setText(aktualnePytanie.getTrescPytania());
