@@ -5,6 +5,7 @@ public class Pytanie {
     private  String[] odpowiedzi;
     private  int poprawnaOdpowiedz;
     private boolean czyPoprawnieOdpowiedziano;
+    private int udzielonaOdp = -1;
 
     private int idUdzielonejOdpowiedzi = -1;
 
@@ -47,5 +48,13 @@ public class Pytanie {
 
     public void sprawdzOdpowiedz(int i) {
 
+    }
+
+    public int getUdzielonaOdp() {
+        return udzielonaOdp;
+    }
+
+    public void setUdzielonaOdp(int udzielonaOdp) {
+        this.udzielonaOdp = udzielonaOdp;
     }
 }

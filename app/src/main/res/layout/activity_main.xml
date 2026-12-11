@@ -56,4 +56,12 @@
         android:backgroundTint="#75BCD1"
         android:text="nastepne" />
 
+    <Button
+        android:id="@+id/buttonSprawdz"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Button"
+        tools:visibility="invisible"
+        android:layout_gravity="center"/>
+
 </LinearLayout>

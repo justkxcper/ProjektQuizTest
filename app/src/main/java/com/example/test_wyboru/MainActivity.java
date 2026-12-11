@@ -143,47 +143,6 @@ public class MainActivity extends AppCompatActivity {
 
     }
 
-    //
-     //
-     //
-     //
-     //
-     //
-     //
-     //
-     //
-     //
-     //
-     //
-     //
-     //
-     //
-     //
-
-    //******
-
-    ///
-    ///
-    ///
-    ///              |                 |
-    ///              |_________________|
-    ///                 |           |
-    ///                 |           |
-    ///                 |           |
-    ///                 |           |
-    ///                 |           |
-    ///                 |           |
-    ///                 |           |
-    ///                 |           |
-    ///                 |           |
-    ///                 |           |
-    ///        _________|           |________
-    ///       /                              \
-    ///      /               ||               \
-    ///      |               ||               |
-    ///       \             /  \             /
-    ///        \___________/    \___________/
-
     private void wypelnijWidokPytanie(int ktorePytanie) {
         Pytanie aktualnePytanie = pytanieArrayList.get(ktorePytanie);
         tresc.setText(aktualnePytanie.getTrescPytania());
@@ -262,6 +221,7 @@ public class MainActivity extends AppCompatActivity {
         for (int i = 0; i < radioButtons.length; i++) {
             if (radioButtons[i].isChecked()) {
                 pytanieArrayList.get(aktualnePytanie).sprawdzOdpowiedz(i);
+                return pytanieArrayList
             }
         }
         return false;
@@ -271,5 +231,7 @@ public class MainActivity extends AppCompatActivity {
 
         return 0;
     }
+
+
 
 }
