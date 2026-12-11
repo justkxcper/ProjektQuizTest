@@ -221,7 +221,8 @@ public class MainActivity extends AppCompatActivity {
         for (int i = 0; i < radioButtons.length; i++) {
             if (radioButtons[i].isChecked()) {
                 pytanieArrayList.get(aktualnePytanie).sprawdzOdpowiedz(i);
-                return pytanieArrayList
+                return true;
+                // return pytanieArrayList;
             }
         }
         return false;
